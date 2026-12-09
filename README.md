@@ -49,7 +49,7 @@ Imperial College London · Short Brothers (Spirit AeroSystems, ATI project) &amp
 <ul>
 <li>Nonlinear composite damage modelling: impact and compression after impact</li>
 <li>Re-architected Fortran failure model, <b>60% faster</b>; automated V&amp;V pipeline</li>
-<li>Bio-inspired laminates with up to <b>22% higher CAI strength</b> in tests</li>
+<li>Bio-inspired laminates with up to <b>12% higher CAI strength</b> in tests</li>
 </ul>
 <a href="Imperial_College_London_RA/ImperialCollegeLondon_RA.md">Read more →</a>
 </td>
